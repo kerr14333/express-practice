@@ -1,0 +1,16 @@
+body {
+    font-family: sans-serif ;
+    background-color: #e00;
+}
+
+.wrapper{
+    width: 700px;
+    margin: 0 auto;
+    background-color: #eee;
+    padding: 10px;
+}
+
+header, footer {
+    background-color: blue;
+    padding: 20px;
+}
